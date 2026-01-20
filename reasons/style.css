@@ -1,0 +1,95 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #000000;
+    color: #f5eaea;
+    font-family: 'Georgia', cursive;
+    overflow: hidden;
+}
+
+.container {
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+.counter {
+    color: #800020;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 3px #550010;
+}
+
+.reason {
+    font-size: 1.4em;
+    max-width: 800px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+    color: #f5eaea;
+    text-shadow: 1px 1px 5px #550010;
+    opacity: 0;
+}
+
+.fade-slide {
+    animation: fadeSlide 0.8s ease forwards;
+}
+
+@keyframes fadeSlide {
+    0% {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+button {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 25px;
+    background: #800020;
+    color: white;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #a0002a;
+}
+
+/* Floating hearts */
+.heart {
+    position: absolute;
+    font-size: 20px;
+    animation: floatUp linear infinite;
+    color: #800020;
+}
+
+@keyframes floatUp {
+    from {
+        transform: translateY(100vh);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(-10vh);
+        opacity: 0;
+    }
+}
+
+/* Final note glow */
+.final-note {
+    font-size: 1.4em;
+    color: #f5eaea;
+    text-shadow: 0 0 8px #800020, 0 0 15px #a0002a;
+    opacity: 0;
+    transition: opacity 1.5s ease-in;
+}
